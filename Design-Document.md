@@ -54,6 +54,7 @@ For creating a new one, they will write what the project is and whether they are
 - Store the reflections in `ReflectionTableViewController`
 - Configure CoreData to store reflections
 - Put in preset "whys"
+- Research and learn from competition
 - (?) Use Firebase to save data across devices
 - Start polishing UI
 ​
