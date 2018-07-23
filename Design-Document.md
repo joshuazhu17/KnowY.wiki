@@ -23,13 +23,29 @@ A user opens the app to look back at their motivation for a project or create a 
 - `WhyTableViewController` displays all the existing "whys"
 - `DetailedWhyViewController` displays the details of an existing "why"
 - `NewWhyViewController` lets a user create a new "why"
+- `ReflectionViewController` lets a user reflect after working on a project
 ​
 ## Other
 - `CoreDataHelper` manages CoreData to save "whys" to the device
+- (?) `FireBaseService` connects with FireBase to save "whys" online
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
+- Make the notes app as a template
+- Configure the + button to the NewWhyViewController
+- Figure out how to create alarms and reminders
+- Let users set a follow-up alarm
 ​
 ## Week 5 - Finish Features
+- Let them write in the ReflectionViewController
+- Store the reflections
+- Put in preset "whys"
+- (?) Use Firebase to save data across devices
+- Start polishing UI
 ​
 ## Week 6 - Polish
+- Finalize layout and design for app
+- Push to App store
+- App Description
+- Screenshots
+- Name
