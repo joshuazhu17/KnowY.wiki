@@ -45,12 +45,14 @@ For creating a new one, they will write what the project is and whether they are
 ## Week 4 - Usable Build
 - Make the notes app as a template
 - Configure the + button to the `NewWhyViewController`
+- Set up storyboard architecture for reflections
 - Figure out how to create alarms and reminders
 - Let users set a follow-up alarm
+- Let users reflect in the `NewReflectionViewController`
 ​
 ## Week 5 - Finish Features
-- Let users reflect in the `NewReflectionViewController`
 - Store the reflections in `ReflectionTableViewController`
+- Configure CoreData to store reflections
 - Put in preset "whys"
 - (?) Use Firebase to save data across devices
 - Start polishing UI
