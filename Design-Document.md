@@ -14,8 +14,8 @@ For creating a new goal, they will first be asked whether they are serious about
 # Technical
 ## Models
 - `Goal` Core Data Model
-  - `projectName: String`
-  - `projectDetails: String`
+  - `goalName: String`
+  - `goalDetails: String`
   - `reminderTime: Date`
   - `why: String`
   - `records: [Reflection]`
