@@ -9,23 +9,23 @@ A user opens the app to look back at their motivation for a project or create a 
 ​
 # Technical
 ## Models
-- 'Why' Core Data Model
-  - 'projectName: String'
-  - 'projectDetails: String'
-  - 'reminderTime: Date'
-  - 'why: String'
+- `Why` Core Data Model
+  - `projectName: String`
+  - `projectDetails: String`
+  - `reminderTime: Date`
+  - `why: String`
 ​
 ## Views
-- 'WhyTableViewCell' subclasses 'TableViewCell' to show the preview of a "why"
+- `WhyTableViewCell` subclasses `TableViewCell` to show the preview of a "why"
 ​
 ## Controllers
-- 'UINavigationBarController' goes between the list of "whys" and the details of a "why"
-- 'WhyTableViewController' displays all the existing "whys"
-- 'DetailedWhyViewController' displays the details of an existing "why"
-- 'NewWhyViewController' lets a user create a new "why"
+- `UINavigationBarController` goes between the list of "whys" and the details of a "why"
+- `WhyTableViewController` displays all the existing "whys"
+- `DetailedWhyViewController` displays the details of an existing "why"
+- `NewWhyViewController` lets a user create a new "why"
 ​
 ## Other
-- 'CoreDataHelper' manages CoreData to save "whys" to the device
+- `CoreDataHelper` manages CoreData to save "whys" to the device
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
