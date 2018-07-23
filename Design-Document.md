@@ -1,19 +1,19 @@
 # KnowY
-KnowY is a motivational app that gets users to figure out why they're doing what they're doing.
+KnowY is a motivational app that gets users to figure out why they want to do what they want to do.
 ​
 ## Audience
-Anyone who wants their goals and dreams accomplished but hasn't been able to can use this app. Many other apps use external motivation to make people do things, like quotes for motivational quotes or progress trackers, but they never get at why the person is trying to accomplish it, hence limiting their effect. With KnowY, you can figure out the "why" of what you're aiming for, and genuinely motivate yourself from the inside.
+Anyone who wants their goals and dreams accomplished but hasn't been able to can use this app. Many other apps use external motivation to make people do things, like motivational quotes or progress trackers, but they never get at why the person is trying to accomplish it, hence limiting their effect. With KnowY, you can figure out the "why" of what you're aiming for, and genuinely motivate yourself from the inside.
 ​
 ## Experience
-A user opens the app to look back at their motivation for a project or create a "why" for a new project.
+A user opens the app to look back at their motivation for a goal or create a "why" for a new goal.
 
-For an existing project, a reminder will let them open the app from the lock screen so they can quickly remind themselves, and they can change it if necessary. They set a timer for how long they will work on it, and after the timer is done, the app lets them reflect on how well they worked and save it.
+For an existing goal, a reminder will let them open the app from the lock screen directly to the "why" of their goal. From there, they set a timer for how long they will work on it. After the timer is done, the app lets them reflect on how well they worked, and save that reflection for future reference.
 
-For creating a new one, they will write what the project is and whether they are serious about getting it done, before letting them write a "why" by themselves or picking a preexisting one. The final step is setting up a scheduled reminder for when they want to start working on the project.
+For creating a new goal, they will first be asked whether they are serious about achieving that goal. If they are committed to the goal, they will write a "why" for it or picking a preexisting one, and set a scheduled reminder for when they want to work on it.
 ​
 # Technical
 ## Models
-- `Why` Core Data Model
+- `Goal` Core Data Model
   - `projectName: String`
   - `projectDetails: String`
   - `reminderTime: Date`
@@ -25,29 +25,30 @@ For creating a new one, they will write what the project is and whether they are
   - `date: Date`
 ​
 ## Views
-- `WhyTableViewCell` subclasses `TableViewCell` to show the preview of a "why"
-- `ReflectionTableViewCell` subclasses `TableViewCell` to show a reflection of a "why"
+- `GoalTableViewCell` subclasses `TableViewCell` to show the preview of a goal
+- `ReflectionTableViewCell` subclasses `TableViewCell` to show a reflection of a goal
 ​
 ## Controllers
-- `UINavigationBarController` goes between the list of "whys" and the details of a "why"
-- `WhyTableViewController` displays all the existing "whys"
-- `DetailedWhyViewController` displays the details of an existing "why"
-- `ReflectionTableViewController` displays all the reflections of a "why"
-- `DetailedReflectionViewController` displays the details of an existing reflection of a "why"
-- `NewWhyViewController` lets a user create a new "why"
-- `NewReflectionViewController` lets a user reflect after working on a project
+- `UINavigationBarController` goes between views
+- `GoalTableViewController` displays all the existing goals
+- `DetailedGoalViewController` displays the details of an existing goal
+- `ReflectionTableViewController` displays all the reflections of a goal
+- `DetailedReflectionViewController` displays the details of an existing reflection of a goal
+- `NewGoalViewController` lets a user create a new goal
+- `NewReflectionViewController` lets a user reflect after working towards a goal
+- `NewTimerViewController` lets a user create a timer for how long they will work towards a goal
+- `CountdownViewController` shows how much time is left in the timer
 ​
 ## Other
-- `CoreDataHelper` manages CoreData to save "whys" to the device
-- (?) `FireBaseService` connects with FireBase to save "whys" online
+- `CoreDataHelper` manages CoreData to save goals to the device
+- (?) `FireBaseService` connects with FireBase to save goals online
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
 - Make the notes app as a template
 - Configure the + button to the `NewWhyViewController`
-- Set up storyboard architecture for reflections
 - Figure out how to create alarms and reminders
-- Let users set a follow-up alarm
+- Let users set alarms with the `NewTimerViewController` and `CountdownViewController`
 - Let users reflect in the `NewReflectionViewController`
 ​
 ## Week 5 - Finish Features
