@@ -45,8 +45,8 @@ For creating a new goal, they will first be asked whether they are serious about
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
-- Make the notes app as a template
-- Configure the + button to the `NewWhyViewController`
+- Set up storyboard architecture
+- Configure the + button to the `NewGoalViewController`
 - Figure out how to create alarms and reminders
 - Let users set alarms with the `NewTimerViewController` and `CountdownViewController`
 - Let users reflect in the `NewReflectionViewController`
