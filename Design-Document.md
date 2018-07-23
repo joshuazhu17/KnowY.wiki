@@ -27,8 +27,11 @@ For creating a new goal, they will first be asked whether they are serious about
 ## Views
 - `GoalTableViewCell` subclasses `TableViewCell` to show the preview of a goal
 - `ReflectionTableViewCell` subclasses `TableViewCell` to show a reflection of a goal
+![](https://github.com/joshuazhu17/KnowY/blob/master/PaperPrototype1.jpeg)
+![](https://github.com/joshuazhu17/KnowY/blob/master/PaperPrototype2.jpeg)​
+![](https://github.com/joshuazhu17/KnowY/blob/master/PaperPrototype3.jpeg)
+![](https://github.com/joshuazhu17/KnowY/blob/master/PaperPrototype4.jpeg)
 
-​
 ## Controllers
 - `UINavigationBarController` goes between views
 - `GoalTableViewController` displays all the existing goals
