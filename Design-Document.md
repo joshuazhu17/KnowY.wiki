@@ -38,8 +38,8 @@ For creating a new goal, they will first be asked whether they are serious about
 - `DetailedGoalViewController` displays the details of an existing goal
 - `ReflectionTableViewController` displays all the reflections of a goal
 - `DetailedReflectionViewController` displays the details of an existing reflection of a goal
-- `NewGoalViewController` lets a user create a new goal
-- `NewReflectionViewController` lets a user reflect after working towards a goal
+- `EditGoalViewController` lets a user create a new goal or edit an existing one depending on where it is called from
+- `EditReflectionViewController` lets a user reflect after working towards a goal or edit an existing reflection depending on where it is called from
 - `NewTimerViewController` lets a user create a timer for how long they will work towards a goal
 - `CountdownViewController` shows how much time is left in the timer
 ​
