@@ -57,10 +57,12 @@ For creating a new goal, they will first be asked whether they are serious about
 - Let users reflect in the `NewReflectionViewController`
 ​
 ## Week 5 - Finish Features
+- Incorporate feedback from user testing
 - Store the reflections in `ReflectionTableViewController`
 - Configure CoreData to store reflections
 - Put in preset "whys"
 - Research and learn from competition
+- (?) Use swipe gestures to make UI easier to interact with
 - (?) Use Firebase to save data across devices
 - Start polishing UI
 ​
