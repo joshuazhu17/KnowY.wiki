@@ -46,7 +46,7 @@ For creating a new goal, they will first be asked whether they are serious about
 ​
 ## Other
 - `CoreDataHelper` manages CoreData to save goals to the device
-- (?) `FireBaseService` connects with FireBase to save goals online
+- `NotificationsHelper` contains all the code that deals with user notifications
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
