@@ -54,16 +54,15 @@ For creating a new goal, they will first be asked whether they are serious about
 - Let users create new goals with `NewGoalViewController` and store them
 - Figure out how to create alarms and reminders
 - Let users set alarms with the `NewTimerViewController` and `CountdownViewController`
-- Let users reflect in the `NewReflectionViewController`
 ​
 ## Week 5 - Finish Features
-- Incorporate feedback from user testing
-- Store the reflections in `ReflectionTableViewController`
-- Configure CoreData to store reflections
-- Put in preset "whys"
+- Incorporate feedback from user testing, squash bugs
+- Let users write reflections in `EditReflectionViewController` and save them in `ReflectionTableViewController`
+- Make reminder schedules and notification features more detailed
 - Research and learn from competition
+- (?) Add tutorial pages for first-time users
 - (?) Use swipe gestures to make UI easier to interact with
-- (?) Use Firebase to save data across devices
+- (?) Put in preset "whys"
 - Start polishing UI
 ​
 ## Week 6 - Polish
